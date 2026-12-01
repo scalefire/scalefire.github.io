@@ -1,0 +1,683 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Scalefire — Growth & Performance</title>
+<meta name="description" content="Scalefire: tráfego pago, funis e criativos para escalar o faturamento do seu negócio.">
+<meta name="theme-color" content="#111111">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Scalefire — Growth & Performance">
+<meta property="og:description" content="Tráfego pago, funis e criativos para escalar o faturamento do seu negócio.">
+<meta property="og:locale" content="pt_BR">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"Scalefire","description":"Agência de growth e performance: tráfego pago, funis, criativos e CRO.","email":"scalefire.marketing@gmail.com"}</script>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-41 -71 230 230'%3E%3Crect x='-41' y='-71' width='230' height='230' rx='50' fill='%23111'/%3E%3Cpath fill='%23FF4F12' transform='skewX%28-14%29 translate%2814 0%29' d='M22,0 H120 L142,-12 L134,22 H90 V39 H122 V61 H90 V100 H68 V22 H22 V39 H38 A22 22 0 0 1 60 61 V78 A22 22 0 0 1 38 100 H0 V78 H38 V61 H22 A22 22 0 0 1 0 39 V22 A22 22 0 0 1 22 0 Z'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --fire:#FF4F12; --fire-2:#FF7A3D; --ink:#111111; --ink-2:#1A1A1A; --ink-3:#242424;
+  --sand:#F4EFE6; --sand-2:#E8E0D2; --mut:#8A857C; --line:rgba(244,239,230,.12);
+  --r:18px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,sans-serif;background:var(--ink);color:var(--sand);-webkit-font-smoothing:antialiased}
+a:focus-visible,button:focus-visible,.btn:focus-visible{outline:2px solid var(--fire);outline-offset:3px}
+a{color:inherit;text-decoration:none}
+::selection{background:var(--fire);color:var(--ink)}
+.d{font-family:Anton,Impact,sans-serif;text-transform:uppercase;font-weight:400;letter-spacing:.01em;line-height:.95}
+.wrap{max-width:1240px;margin:0 auto;padding:0 28px}
+.tag{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--fire)}
+.tag::before{content:"";width:8px;height:8px;background:var(--fire);display:block}
+
+/* grain */
+body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:100;opacity:.06;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+
+/* progress */
+#prog{position:fixed;top:0;left:0;height:3px;background:var(--fire);width:0;z-index:60}
+
+/* cursor glow */
+#glow{position:fixed;width:520px;height:520px;border-radius:50%;pointer-events:none;z-index:0;
+  background:radial-gradient(circle,rgba(255,79,18,.14),transparent 60%);left:0;top:0;transform:translate(-9999px,-9999px);will-change:transform}
+
+/* nav */
+nav{position:fixed;top:0;left:0;right:0;z-index:50;transition:background .3s,border-color .3s;border-bottom:1px solid transparent}
+nav.s{background:rgba(17,17,17,.82);backdrop-filter:blur(14px);border-color:var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:76px}
+.brand{display:flex;align-items:center;gap:12px}
+.mark{width:54px;height:37px;display:block;flex:none}
+.mark svg{width:100%;height:100%}
+.brand b{font-family:Anton;font-weight:400;font-size:24px;letter-spacing:.04em;text-transform:uppercase}
+.brand b span{color:var(--fire)}
+.links{display:flex;gap:34px;font-size:14px;font-weight:500;color:#cfc9bd}
+.links a{position:relative}
+.links a::after{content:"";position:absolute;left:0;bottom:-6px;height:2px;width:0;background:var(--fire);transition:width .3s}
+.links a:hover{color:var(--sand)}.links a:hover::after{width:100%}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--fire);color:var(--ink);font-weight:700;font-size:15px;padding:15px 24px;border-radius:999px;border:0;cursor:pointer;transition:background .25s,transform .25s;will-change:transform;font-family:inherit}
+.btn:hover{background:var(--sand)}
+.btn svg{width:18px;height:18px;transition:transform .3s}
+.btn:hover svg{transform:translateX(4px) rotate(-45deg)}
+.btn.ghost{background:transparent;color:var(--sand);box-shadow:inset 0 0 0 1.5px rgba(244,239,230,.3)}
+.btn.ghost:hover{box-shadow:inset 0 0 0 1.5px var(--sand);background:transparent}
+.burger{display:none;background:none;border:0;color:var(--sand);width:44px;height:44px;cursor:pointer}
+.burger span{display:block;width:24px;height:2px;background:currentColor;margin:5px auto;transition:.3s}
+
+/* hero */
+.hero{position:relative;min-height:100vh;display:flex;align-items:center;padding:120px 0 90px;overflow:hidden}
+#embers{position:absolute;inset:0;width:100%;height:100%;z-index:0}
+.hero .wrap{position:relative;z-index:2;width:100%}
+.hero h1{font-size:clamp(56px,8.4vw,148px);margin:22px 0 14px}
+.hero h1 .ln{display:block;overflow:hidden;padding-top:.06em}
+.hero h1 .ln>span{display:inline-block;transform:translateY(105%);animation:up 1s cubic-bezier(.2,.8,.2,1) forwards}
+.hero h1 .ln:nth-child(2)>span{animation-delay:.12s}
+.hero h1 .ln:nth-child(3)>span{animation-delay:.24s}
+.hero h1 .o{color:transparent;-webkit-text-stroke:2px var(--sand)}
+.hero h1 .f{color:var(--fire)}
+@keyframes up{to{transform:none}}
+.hero-row{display:grid;grid-template-columns:1.1fr 1fr;gap:40px;align-items:center}
+.micro{font-size:13px;color:var(--mut);margin-top:14px;opacity:0;animation:fade .9s .85s forwards}
+.hero p.lead{font-size:clamp(17px,1.5vw,20px);line-height:1.55;color:#cfc9bd;max-width:520px;opacity:0;animation:fade .9s .6s forwards}
+.hero .ctas{display:flex;gap:14px;flex-wrap:wrap;margin-top:32px;opacity:0;animation:fade .9s .75s forwards}
+@keyframes fade{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+.stairs{justify-self:end;width:100%;max-width:340px;opacity:0;animation:fade 1s .5s forwards}
+.stairs svg{width:100%;height:auto;overflow:visible}
+.stairs .step{transform-origin:bottom;transform:scaleY(0);animation:grow .7s cubic-bezier(.2,.8,.2,1) forwards}
+@keyframes grow{to{transform:scaleY(1)}}
+.stairs .flame{transform-origin:50% 100%;animation:flick 1.6s ease-in-out infinite alternate}
+@keyframes flick{0%{transform:scale(1,1) rotate(-1deg)}50%{transform:scale(.96,1.05) rotate(1.5deg)}100%{transform:scale(1.03,.97) rotate(-.5deg)}}
+.scroll-hint{position:absolute;bottom:28px;left:50%;transform:translateX(-50%);z-index:2;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--mut);display:flex;flex-direction:column;align-items:center;gap:10px}
+.scroll-hint i{width:1px;height:44px;background:linear-gradient(var(--fire),transparent);display:block;animation:drop 1.8s infinite}
+@keyframes drop{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+
+/* marquee */
+.mqs{overflow-x:clip;overflow-y:visible;padding:14px 0}
+.mq{background:var(--fire);color:var(--ink);overflow:hidden;padding:22px 0;transform:rotate(-1.6deg);margin:0 -20px;position:relative;z-index:3}
+.mq.b{background:var(--sand);transform:rotate(1.2deg);margin-top:-14px;z-index:2}
+.mq .t{display:flex;width:max-content;animation:mq 30s linear infinite}
+.mq.b .t{animation-direction:reverse;animation-duration:38s}
+.mq span{font-family:Anton;font-size:40px;text-transform:uppercase;padding:0 26px;display:flex;align-items:center;gap:52px;white-space:nowrap}
+.mq span::after{content:"";width:16px;height:16px;background:var(--ink);transform:rotate(45deg)}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+section{position:relative;z-index:1}
+.sec{padding:140px 0}
+.h2{font-size:clamp(46px,7vw,104px);margin:28px 0 0}
+.h2 em{font-style:normal;color:var(--fire)}
+.sub{color:#bdb6aa;font-size:18px;line-height:1.6;max-width:560px}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(40px);transition:opacity .9s cubic-bezier(.2,.8,.2,1),transform .9s cubic-bezier(.2,.8,.2,1)}
+.rv.in{opacity:1;transform:none}
+
+/* manifesto */
+.manifesto{padding:170px 0 120px}
+.manifesto p{font-family:Anton;text-transform:uppercase;font-size:clamp(34px,5vw,72px);line-height:1.05}
+.manifesto p .w{color:#3a3834;transition:color .4s}
+.manifesto p .w.on{color:var(--sand)}
+.manifesto p .w.hot.on{color:var(--fire)}
+
+/* services */
+.svc-head{display:flex;justify-content:space-between;align-items:end;gap:40px;flex-wrap:wrap;margin-bottom:64px}
+.svc{border-top:1px solid var(--line)}
+.svc-i{display:grid;grid-template-columns:90px 1fr 1.1fr 60px;gap:28px;align-items:center;padding:34px 0;border-bottom:1px solid var(--line);position:relative;overflow:hidden;color:inherit}
+.svc-i::before{content:"";position:absolute;inset:0;background:var(--fire);transform:scaleY(0);transform-origin:bottom;transition:transform .5s cubic-bezier(.7,0,.2,1);z-index:-1}
+.svc-i:hover::before{transform:scaleY(1)}
+.svc-i:hover{color:var(--ink)}
+.svc-i .n{font-family:Anton;font-size:34px;color:var(--fire);transition:color .3s}
+.svc-i:hover .n{color:var(--ink)}
+.svc-i h3{font-family:Anton;font-weight:400;text-transform:uppercase;font-size:clamp(30px,3.6vw,52px);line-height:1}
+.svc-i p{color:#bdb6aa;line-height:1.6;font-size:16px;transition:color .3s}
+.svc-i:hover p{color:var(--ink)}
+.svc-i .ar{width:52px;height:52px;border-radius:50%;border:1.5px solid var(--line);display:grid;place-items:center;transition:.4s}
+.svc-i:hover .ar{background:var(--ink);border-color:var(--ink);color:var(--fire);transform:rotate(-45deg)}
+.svc-i .ar svg{width:20px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.chips b{font-size:12px;font-weight:600;padding:5px 11px;border-radius:999px;border:1px solid var(--line);color:#cfc9bd;transition:.3s}
+.svc-i:hover .chips b{border-color:rgba(17,17,17,.3);color:var(--ink)}
+
+/* method */
+.method{background:var(--sand);color:var(--ink);border-radius:40px 40px 0 0}
+.method .h2 em,.method .tag{color:#C23A00}
+.method .tag::before{background:#C23A00}
+.method .sub{color:#5d574d}
+.m-grid{display:grid;grid-template-columns:1fr 1.25fr;gap:70px;margin-top:20px}
+.m-stick{position:sticky;top:120px;align-self:start}
+.m-meter{margin-top:46px;display:flex;align-items:end;gap:10px;height:200px}
+.m-meter i{flex:1;background:#d9d0c0;border-radius:6px 6px 0 0;transition:background .5s,height .6s cubic-bezier(.2,.8,.2,1)}
+.m-meter i.on{background:var(--fire)}
+.m-meter i:nth-child(1){height:25%}.m-meter i:nth-child(2){height:48%}.m-meter i:nth-child(3){height:72%}.m-meter i:nth-child(4){height:100%}
+.m-lbl{display:flex;gap:10px;margin-top:10px}.m-lbl span{flex:1;font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#6b6458}
+.steps{display:flex;flex-direction:column;gap:22px}
+.step-c{background:#fff;border-radius:26px;padding:40px;border:1px solid #e3dacb;transition:transform .5s,box-shadow .5s,border-color .5s}
+.step-c.act{border-color:var(--fire);box-shadow:0 30px 60px -30px rgba(255,79,18,.45),inset 5px 0 0 var(--fire)}
+.step-c .k{display:flex;justify-content:space-between;align-items:center;margin-bottom:22px}
+.step-c .k b{font-family:Anton;font-weight:400;font-size:64px;color:var(--fire);line-height:1}
+.step-c .k span{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;background:var(--ink);color:var(--sand);padding:7px 12px;border-radius:999px}
+.step-c h3{font-family:Anton;font-weight:400;text-transform:uppercase;font-size:44px;line-height:1;margin-bottom:14px}
+.step-c p{color:#5d574d;line-height:1.65}
+.step-c ul{list-style:none;margin-top:18px;display:grid;gap:8px}
+.step-c li{display:flex;gap:10px;font-weight:600;font-size:15px}
+.step-c li::before{content:"";width:14px;height:14px;margin-top:3px;flex:none;background:var(--fire);clip-path:polygon(0 100%,0 60%,33% 60%,33% 30%,66% 30%,66% 0,100% 0,100% 100%)}
+
+/* calc */
+.calc-sec{background:var(--sand);color:var(--ink);padding:40px 0 140px}
+.calc{background:var(--ink);color:var(--sand);border-radius:36px;padding:64px;display:grid;grid-template-columns:1fr 1fr;gap:60px;position:relative;overflow:hidden}
+.calc::before{content:"";position:absolute;width:600px;height:600px;right:-200px;top:-250px;background:radial-gradient(circle,rgba(255,79,18,.28),transparent 65%)}
+.calc>*{position:relative}
+.fld{margin-top:30px}
+.fld .top{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-bottom:12px;font-size:14px;color:#bdb6aa;font-weight:500}
+.fld .top output{font-family:Anton;font-size:26px;color:var(--sand);white-space:nowrap;flex-shrink:0}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:6px;border-radius:6px;background:#333;outline:none;cursor:pointer}
+input[type=range]:focus-visible{outline:2px solid var(--fire);outline-offset:8px}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:24px;height:24px;border-radius:50%;background:var(--fire);border:4px solid var(--ink);box-shadow:0 0 0 2px var(--fire);cursor:grab}
+input[type=range]::-moz-range-thumb{width:18px;height:18px;border-radius:50%;background:var(--fire);border:4px solid var(--ink);box-shadow:0 0 0 2px var(--fire);cursor:grab}
+.res{background:var(--ink-3);border:1px solid var(--line);border-radius:26px;padding:40px;display:flex;flex-direction:column;justify-content:space-between}
+.res .big{font-family:Anton;font-size:clamp(48px,6vw,84px);color:var(--fire);line-height:1;margin:10px 0 6px;font-variant-numeric:tabular-nums}
+.res .lbl{font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--mut)}
+.kpis{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:30px}
+.kpi{background:var(--ink);border-radius:16px;padding:18px}
+.kpi b{display:block;font-family:Anton;font-weight:400;font-size:clamp(24px,2.4vw,30px);white-space:nowrap;margin-top:6px;font-variant-numeric:tabular-nums}
+.kpi small{font-size:12px;color:var(--mut);font-weight:600;letter-spacing:.06em;text-transform:uppercase}
+.note{font-size:12px;color:var(--mut);margin-top:18px;line-height:1.5}
+.sim-cta{margin-top:26px;width:100%;justify-content:center}
+
+/* why / compare */
+.cmp{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:64px}
+.cmp>div{border-radius:28px;padding:44px}
+.cmp .bad{background:var(--ink-2);border:1px solid var(--line)}
+.cmp .good{background:var(--fire);color:var(--ink)}
+.cmp h3{font-family:Anton;font-weight:400;text-transform:uppercase;font-size:36px;margin-bottom:26px}
+.cmp ul{list-style:none;display:grid;gap:16px}
+.cmp li{display:flex;gap:14px;font-size:16px;line-height:1.5;font-weight:500}
+.cmp .bad li{color:#9b958a}
+.cmp li i{flex:none;width:26px;height:26px;border-radius:50%;display:grid;place-items:center;font-style:normal;font-weight:800;font-size:14px}
+.cmp .bad li i{background:#2c2a27;color:#8a857c}
+.cmp .good li i{background:var(--ink);color:var(--fire)}
+
+/* faq */
+.faq{max-width:900px;margin:60px auto 0}
+.q{border-bottom:1px solid var(--line)}
+.q h3{font:inherit}
+.q button{width:100%;background:none;border:0;color:var(--sand);text-align:left;padding:30px 0;display:flex;justify-content:space-between;align-items:center;gap:20px;cursor:pointer;font-family:Anton;text-transform:uppercase;font-size:clamp(22px,2.4vw,30px)}
+.q button i{flex:none;width:44px;height:44px;border-radius:50%;border:1.5px solid var(--line);position:relative;transition:.4s}
+.q button i::before,.q button i::after{content:"";position:absolute;left:50%;top:50%;width:14px;height:2px;background:currentColor;transform:translate(-50%,-50%);transition:.4s}
+.q button i::after{transform:translate(-50%,-50%) rotate(90deg)}
+.q.open button i{background:var(--fire);border-color:var(--fire);color:var(--ink);transform:rotate(180deg)}
+.q.open button i::after{transform:translate(-50%,-50%) rotate(0)}
+.q .a{display:grid;grid-template-rows:0fr;transition:grid-template-rows .5s cubic-bezier(.2,.8,.2,1)}
+.q.open .a{grid-template-rows:1fr}
+.q .a>div{overflow:hidden}
+.q .a p{color:#bdb6aa;line-height:1.7;padding-bottom:30px;max-width:720px;font-size:17px}
+
+/* quem somos */
+.about{display:grid;grid-template-columns:1.05fr 1fr;gap:60px;align-items:start;margin-top:30px}
+.about .story p{color:#cfc9bd;font-size:19px;line-height:1.7;margin-top:20px}
+.about .story p b{color:var(--sand)}
+.about .vals{display:grid;gap:14px}
+.about .val{background:var(--ink-2);border:1px solid var(--line);border-radius:22px;padding:26px 28px;display:flex;gap:20px;align-items:flex-start}
+.about .val .ic{flex:none;width:52px;height:52px;border-radius:14px;background:var(--fire);color:var(--ink);display:grid;place-items:center;font-family:Anton;font-size:24px}
+.about .val h3{font-family:Anton;font-weight:400;text-transform:uppercase;font-size:26px;letter-spacing:.01em}
+.about .val p{color:#bdb6aa;font-size:15.5px;line-height:1.6;margin-top:6px}
+@media (max-width:980px){.about{grid-template-columns:1fr;gap:36px}}
+
+/* cta */
+.cta{padding:60px 0 140px}
+.cta-box{background:var(--fire);color:var(--ink);border-radius:40px;padding:80px 64px;display:grid;grid-template-columns:1.1fr 1fr;gap:60px;position:relative;overflow:hidden}
+.cta-box .big-fl{position:absolute;left:-120px;bottom:-170px;width:460px;opacity:.1;pointer-events:none}
+.cta-box .tag::before{background:var(--ink)}
+.cta-box ol{margin:22px 0 0 0;padding-left:0;list-style:none;display:grid;gap:10px;font-weight:600;font-size:16px;max-width:460px}
+.cta-box ol li{display:flex;gap:12px}
+.cta-box ol li b{flex:none;width:26px;height:26px;border-radius:50%;background:var(--ink);color:var(--fire);display:grid;place-items:center;font-size:13px}
+.cta-box h2{font-size:clamp(54px,7.5vw,118px)}
+.cta-box p{font-size:18px;line-height:1.6;margin-top:24px;max-width:440px;font-weight:500}
+form{display:grid;gap:12px;position:relative}
+form label{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;display:grid;gap:7px}
+form input,form select{font:inherit;font-size:16px;font-weight:500;text-transform:none;letter-spacing:0;background:rgba(255,255,255,.2);border:1.5px solid rgba(17,17,17,.28);border-radius:14px;padding:15px 16px;color:var(--ink);outline:none;transition:.25s;width:100%}
+form input::placeholder{color:rgba(17,17,17,.62)}
+form input:focus-visible,form select:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+#f-status{font-size:14px;font-weight:600;text-align:center;min-height:0}
+form input:focus,form select:focus{border-color:var(--ink);background:rgba(255,255,255,.3)}
+form .two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+form .btn{background:var(--ink);color:var(--sand);justify-content:center;padding:19px;margin-top:6px;font-size:16px}
+form .btn:hover{background:#000}
+form small{font-size:13px;font-weight:500;opacity:.8;text-align:center}
+
+/* footer */
+footer{border-top:1px solid var(--line);padding:80px 0 40px;position:relative;z-index:1;overflow:hidden}
+.f-top{display:flex;justify-content:space-between;gap:40px;flex-wrap:wrap}
+.f-cols{display:flex;gap:80px;flex-wrap:wrap}
+.f-cols h3{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--mut);margin-bottom:16px}
+.f-cols a{display:block;color:#cfc9bd;margin-bottom:10px;font-size:15px}
+.f-cols a:hover{color:var(--fire)}
+.f-word{font-family:Anton;text-transform:uppercase;font-size:clamp(60px,24.4vw,324px);line-height:1;padding-top:.04em;letter-spacing:-.01em;margin:60px 0 20px;white-space:nowrap;color:var(--sand);
+  -webkit-mask-image:linear-gradient(180deg,#000 50%,transparent 95%);mask-image:linear-gradient(180deg,#000 50%,transparent 95%)}
+.f-word span{color:var(--fire)}
+.f-bot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:13px;color:var(--mut)}
+
+/* float */
+.wa{position:fixed;right:24px;bottom:24px;z-index:40;width:60px;height:60px;border-radius:50%;background:#128C7E;display:grid;place-items:center;box-shadow:0 14px 30px -10px rgba(18,140,126,.7);transition:transform .3s}
+.wa:hover{transform:scale(1.08)}
+.wa svg{width:30px;height:30px;fill:#fff}
+
+/* responsive */
+@media (max-width:980px){
+  .links,.nav-cta{display:none}
+  .burger{display:block}
+  nav.open{background:var(--ink)}
+  nav.open .links{display:flex;position:absolute;top:76px;left:0;right:0;flex-direction:column;gap:0;background:var(--ink);padding:10px 28px 30px;border-bottom:1px solid var(--line)}
+  nav.open .links a{padding:16px 0;font-size:20px;font-family:Anton;text-transform:uppercase;color:var(--sand);border-bottom:1px solid var(--line)}
+  nav.open .burger span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+  nav.open .burger span:nth-child(2){opacity:0}
+  nav.open .burger span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+  .hero-row,.m-grid,.calc,.cta-box,.cmp{grid-template-columns:1fr}
+  .stairs{justify-self:start;max-width:220px;margin-top:28px}
+  .scroll-hint{display:none}
+  .hero{min-height:auto;padding-bottom:70px}
+  .m-stick{position:static}
+  .svc-i{grid-template-columns:50px 1fr;gap:12px 18px}
+  .svc-i p{grid-column:2}
+  .svc-i .ar{display:none}
+  .calc{padding:36px 24px}
+  .cta-box{padding:50px 26px}
+  .sec{padding:100px 0}
+  .step-c.act{transform:none}
+}
+@media (max-width:600px){
+  .wrap{padding:0 16px}
+  .mq span{font-size:28px;gap:36px}
+  .cmp>div,.step-c,.res{padding:28px 22px}
+  .step-c h3{font-size:34px}
+  form .two{grid-template-columns:1fr}
+  .kpis{grid-template-columns:1fr 1fr}
+  .res .lbl{letter-spacing:.08em}
+  .m-lbl span{font-size:10px;letter-spacing:.06em}
+  .hero h1 .o{-webkit-text-stroke-width:1.5px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;animation-delay:0s!important;transition-duration:.01ms!important;transition-delay:0s!important}
+  #glow{display:none}
+  .rv{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<div id="prog"></div>
+<div id="glow"></div>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+ <path id="fl" fill-rule="evenodd" d="M50 6 C56 22 74 34 74 56 C74 72 63 84 50 84 C37 84 26 72 26 56 C26 44 33 36 38 26 C40 34 42 39 46 42 C46 30 46 18 50 6 Z M50 50 C54 58 60 62 60 70 C60 76 55 80 50 80 C45 80 40 76 40 70 C40 63 46 58 50 50 Z"/>
+ <g id="sf"><path transform="skewX(-14) translate(14 0)" d="M22,0 H120 L142,-12 L134,22 H90 V39 H122 V61 H90 V100 H68 V22 H22 V39 H38 A22 22 0 0 1 60 61 V78 A22 22 0 0 1 38 100 H0 V78 H38 V61 H22 A22 22 0 0 1 0 39 V22 A22 22 0 0 1 22 0 Z"/></g>
+ <symbol id="arr" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+</defs></svg>
+
+<nav id="nav">
+ <div class="wrap">
+  <a href="#top" class="brand" aria-label="Scalefire">
+   <span class="mark"><svg viewBox="-12 -14 172 116" aria-hidden="true"><use href="#sf" fill="#FF4F12"/></svg></span>
+   <b>Scale<span>fire</span></b>
+  </a>
+  <div class="links" id="menu">
+   <a href="#servicos">Serviços</a><a href="#metodo">Método</a><a href="#simulador">Simulador</a><a href="#quem-somos">Quem somos</a><a href="#faq">FAQ</a>
+  </div>
+  <a href="#contato" class="btn nav-cta mag">Diagnóstico grátis <svg aria-hidden="true"><use href="#arr"/></svg></a>
+  <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+ </div>
+</nav>
+
+<main>
+<header class="hero" id="top">
+ <canvas id="embers" aria-hidden="true"></canvas>
+ <div class="wrap">
+  <span class="tag">Agência de growth & performance</span>
+  <h1 class="d">
+   <span class="ln"><span>Pare de</span></span>
+   <span class="ln"><span class="o">queimar verba.</span></span>
+   <span class="ln"><span>Bota <span class="f">fogo</span> nas vendas.</span></span>
+  </h1>
+  <div class="hero-row">
+   <div>
+    <p class="lead">Para e-commerces, infoprodutores e negócios que já investem em anúncios e querem descobrir onde a verba está vazando. Tráfego, criativo e funil trabalhando juntos, com CAC e ROAS na mesa toda semana.</p>
+    <div class="ctas">
+     <a href="#contato" class="btn mag">Quero meu diagnóstico grátis <svg aria-hidden="true"><use href="#arr"/></svg></a>
+     <a href="#simulador" class="btn ghost mag">Simular resultado</a>
+    </div>
+    <p class="micro">30 min no WhatsApp · sem compromisso · resposta em até 1 dia útil</p>
+   </div>
+   <div class="stairs" aria-hidden="true">
+    <svg viewBox="0 0 400 300">
+     <g fill="#F4EFE6">
+      <rect class="step" x="20"  y="220" width="80" height="80" style="animation-delay:.7s"/>
+      <rect class="step" x="110" y="160" width="80" height="140" style="animation-delay:.85s"/>
+      <rect class="step" x="200" y="100" width="80" height="200" style="animation-delay:1s"/>
+     </g>
+     <rect class="step" x="290" y="40" width="80" height="260" fill="#FF4F12" style="animation-delay:1.15s"/>
+     <g transform="translate(290 -52)"><g class="flame" style="opacity:0;animation:fade .5s 1.6s forwards, flick 1.6s 1.6s ease-in-out infinite alternate"><use href="#fl" fill="#FF4F12" transform="scale(.8)"/></g></g>
+     <g font-family="Inter" font-weight="700" font-size="13" fill="#8A857C">
+      <text x="20" y="210">MÊS 1</text><text x="110" y="150">MÊS 2</text><text x="200" y="90">MÊS 3</text>
+     </g>
+    </svg>
+   </div>
+  </div>
+ </div>
+ <div class="scroll-hint">Role<i></i></div>
+</header>
+
+<div class="mqs" aria-hidden="true">
+<div class="mq"><div class="t" id="mq1"></div></div>
+<div class="mq b"><div class="t" id="mq2"></div></div>
+</div>
+
+<section class="manifesto">
+ <div class="wrap">
+  <span class="tag rv">Manifesto</span>
+  <p id="man" style="margin-top:26px">Marketing bonito que não vende é só <span class="hot">custo.</span> Aqui cada real investido precisa <span class="hot">voltar</span> multiplicado. Sem achismo, sem relatório enfeitado: dado, teste e <span class="hot">escala.</span></p>
+ </div>
+</section>
+
+<section class="sec" id="servicos" style="padding-top:40px">
+ <div class="wrap">
+  <div class="svc-head">
+   <div><span class="tag rv">O que a gente faz</span><h2 class="d h2 rv">Combustível<br>para <em>crescer</em></h2></div>
+   <p class="sub rv">Seis frentes que se conectam. Você contrata o que precisa agora e liga as outras quando for hora de acelerar.</p>
+  </div>
+  <div class="svc">
+   <a href="#contato" class="svc-i rv"><span class="n">01</span><div><h3>Tráfego pago</h3><div class="chips"><b>Meta Ads</b><b>Google Ads</b><b>TikTok Ads</b></div></div><p>Campanhas estruturadas por etapa do funil, com testes semanais de público, oferta e criativo. Verba vai para o que dá retorno.</p><span class="ar"><svg aria-hidden="true"><use href="#arr"/></svg></span></a>
+   <a href="#contato" class="svc-i rv"><span class="n">02</span><div><h3>Criativos que vendem</h3><div class="chips"><b>Vídeo</b><b>UGC</b><b>Estáticos</b></div></div><p>Roteiros com gancho nos 3 primeiros segundos, variações para teste e leitura de métrica de retenção. Criativo é a nova segmentação.</p><span class="ar"><svg aria-hidden="true"><use href="#arr"/></svg></span></a>
+   <a href="#contato" class="svc-i rv"><span class="n">03</span><div><h3>Funis & páginas</h3><div class="chips"><b>Landing pages</b><b>Checkout</b><b>Upsell</b></div></div><p>Páginas rápidas, copy direta e um caminho sem atrito até o pagamento. Cada etapa do funil com meta clara de conversão.</p><span class="ar"><svg aria-hidden="true"><use href="#arr"/></svg></span></a>
+   <a href="#contato" class="svc-i rv"><span class="n">04</span><div><h3>Lançamentos</h3><div class="chips"><b>Infoprodutos</b><b>Perpétuo</b><b>Low ticket</b></div></div><p>Estratégia de captação, aquecimento e carrinho aberto. Ou funil perpétuo rodando todo dia, sem depender de evento.</p><span class="ar"><svg aria-hidden="true"><use href="#arr"/></svg></span></a>
+   <a href="#contato" class="svc-i rv"><span class="n">05</span><div><h3>CRO</h3><div class="chips"><b>Testes A/B</b><b>Heatmaps</b><b>Oferta</b></div></div><p>Aumentar conversão é o jeito mais barato de crescer. A gente testa título, preço, prova e layout até achar o vencedor.</p><span class="ar"><svg aria-hidden="true"><use href="#arr"/></svg></span></a>
+   <a href="#contato" class="svc-i rv"><span class="n">06</span><div><h3>Dados & tracking</h3><div class="chips"><b>Pixel/CAPI</b><b>GA4</b><b>Dashboards</b></div></div><p>Rastreamento certo antes de escalar. Você vê CAC, ROAS e LTV num painel claro, atualizado, sem planilha confusa.</p><span class="ar"><svg aria-hidden="true"><use href="#arr"/></svg></span></a>
+  </div>
+ </div>
+</section>
+
+<section class="sec method" id="metodo">
+ <div class="wrap">
+  <div class="m-grid">
+   <div class="m-stick">
+    <span class="tag rv">Método Scalefire</span>
+    <h2 class="d h2 rv">Quatro degraus<br>até a <em>escala</em></h2>
+    <p class="sub rv" style="margin-top:24px">Nada de sair gastando no primeiro dia. Cada fase destrava a próxima, e você acompanha os números em todas elas.</p>
+    <div class="m-meter" id="meter"><i></i><i></i><i></i><i></i></div>
+    <div class="m-lbl"><span>Raio-x</span><span>Ignição</span><span>Combustão</span><span>Escala</span></div>
+   </div>
+   <div class="steps">
+    <div class="step-c" data-s="0"><div class="k"><b>01</b><span>Semana 1</span></div><h3>Raio-x</h3><p>Análise completa do negócio, já como cliente: oferta, margem, funil atual, contas de anúncio e rastreamento. Saímos com um plano de 90 dias e metas por etapa.</p><ul><li>Auditoria de contas e pixel</li><li>Análise de concorrentes</li><li>Metas de CAC e ROAS</li></ul></div>
+    <div class="step-c" data-s="1"><div class="k"><b>02</b><span>Semanas 2–4</span></div><h3>Ignição</h3><p>Estrutura de campanhas no ar, primeiros lotes de criativos e páginas ajustadas. Fase de testes rápidos com verba controlada.</p><ul><li>Campanhas por etapa do funil</li><li>10+ criativos em teste</li><li>Tracking validado</li></ul></div>
+    <div class="step-c" data-s="2"><div class="k"><b>03</b><span>Mês 2</span></div><h3>Combustão</h3><p>Cortamos o que não performa e dobramos a aposta no que vende. Otimização de página, oferta e público com base nos dados reais.</p><ul><li>Testes A/B contínuos</li><li>Novos ângulos de criativo</li><li>Ajuste de oferta</li></ul></div>
+    <div class="step-c" data-s="3"><div class="k"><b>04</b><span>Mês 3+</span></div><h3>Escala</h3><p>Com CAC sob controle, aumentamos a verba com segurança, abrimos novos canais e trabalhamos recompra e LTV.</p><ul><li>Escala vertical e horizontal</li><li>Novos canais</li><li>Remarketing e recompra</li></ul></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="calc-sec" id="simulador">
+ <div class="wrap">
+  <div class="calc rv">
+   <div>
+    <span class="tag">Simulador</span>
+    <h2 class="d" style="font-size:clamp(40px,5vw,68px);margin-top:16px">Quanto seu<br>tráfego pode <span style="color:var(--fire)">render?</span></h2>
+    <div class="fld"><div class="top"><label for="inv">Investimento mensal em anúncios</label><output id="o-inv" for="inv"></output></div><input type="range" id="inv" aria-describedby="o-inv" min="500" max="50000" step="500" value="5000"></div>
+    <div class="fld"><div class="top"><label for="cpc">Custo por clique (CPC)</label><output id="o-cpc" for="cpc"></output></div><input type="range" id="cpc" aria-describedby="o-cpc" min="0.3" max="5" step="0.1" value="1.2"></div>
+    <div class="fld"><div class="top"><label for="cv">Taxa de conversão da página</label><output id="o-cv" for="cv"></output></div><input type="range" id="cv" aria-describedby="o-cv" min="0.3" max="6" step="0.1" value="1.5"></div>
+    <div class="fld"><div class="top"><label for="tk">Ticket médio</label><output id="o-tk" for="tk"></output></div><input type="range" id="tk" aria-describedby="o-tk" min="20" max="2000" step="10" value="197"></div>
+   </div>
+   <div class="res" aria-live="polite">
+    <div>
+     <div class="lbl">Faturamento estimado / mês</div>
+     <div class="big" id="r-fat">R$ 0</div>
+     <div style="color:#bdb6aa;font-size:15px">com a sua conversão atual</div>
+     <div class="kpis">
+      <div class="kpi"><small>Vendas</small><b id="r-v">0</b></div>
+      <div class="kpi"><small>ROAS</small><b id="r-roas">0x</b></div>
+      <div class="kpi"><small>Custo por venda</small><b id="r-cpa">R$ 0</b></div>
+      <div class="kpi" style="background:var(--fire);color:var(--ink)"><small style="color:var(--ink)">Se a conversão subir 30%</small><b id="r-up">R$ 0</b></div>
+     </div>
+    </div>
+    <p class="note">Estimativa simples (verba ÷ CPC × conversão × ticket) só para ter uma ideia. O número real depende da oferta, do mercado e do funil — é isso que a gente levanta no diagnóstico. Não considera margem nem impostos.</p>
+    <a href="#contato" class="btn sim-cta" id="sim-cta">Quero descobrir meus números reais <svg aria-hidden="true"><use href="#arr"/></svg></a>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="sec">
+ <div class="wrap">
+  <span class="tag rv">Por que Scalefire</span>
+  <h2 class="d h2 rv">Agência comum<br>vs. <em>Scalefire</em></h2>
+  <div class="cmp">
+   <div class="bad rv"><h3>Agência comum</h3><ul>
+    <li><i>×</i>Relatório cheio de curtida e alcance</li>
+    <li><i>×</i>Mesma campanha rodando por meses</li>
+    <li><i>×</i>Criativo genérico de banco de imagem</li>
+    <li><i>×</i>Some justo quando o resultado cai</li>
+    <li><i>×</i>Contrato longo para te prender</li></ul></div>
+   <div class="good rv"><h3>Scalefire</h3><ul>
+    <li><i>✓</i>Métrica que importa: venda, CAC e ROAS</li>
+    <li><i>✓</i>Testes novos toda semana</li>
+    <li><i>✓</i>Criativo feito para a sua oferta</li>
+    <li><i>✓</i>Reunião semanal com número e próximo passo, principalmente quando o resultado cai</li>
+    <li><i>✓</i>Você fica porque dá resultado, não por multa</li></ul></div>
+  </div>
+ </div>
+</section>
+
+<section class="sec" id="quem-somos" style="padding-top:20px">
+ <div class="wrap">
+  <span class="tag rv">Quem somos</span>
+  <div class="about">
+   <div class="story rv">
+    <h2 class="d h2">Pequenos no tamanho.<br><em>Grandes</em> na vontade.</h2>
+    <p>A Scalefire nasceu como o novo projeto de <b>Pedro Otávio Lenhart Antoniazzi</b>, uma criança que resolveu começar cedo: estudar marketing de verdade, testar tudo e ajudar negócios a venderem mais.</p>
+    <p>Somos <b>novos no mercado</b> e não vamos fingir que não. Por isso cada cliente recebe atenção total, e a gente cuida da sua verba como se fosse nossa.</p>
+   </div>
+   <div class="vals">
+    <div class="val rv"><span class="ic">01</span><div><h3>Poucos clientes por vez</h3><p>Estamos começando agora, então cada projeto recebe tempo e cuidado de verdade.</p></div></div>
+    <div class="val rv"><span class="ic">02</span><div><h3>Transparência total</h3><p>Você vê cada número: quanto investiu, quanto vendeu e quanto custou cada cliente.</p></div></div>
+    <div class="val rv"><span class="ic">03</span><div><h3>Valores só depois do diagnóstico</h3><p>Primeiro a gente entende o seu negócio. Se fizer sentido trabalhar junto, aí sim montamos uma proposta do tamanho da sua necessidade.</p></div></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="sec" id="faq" style="padding-top:20px">
+ <div class="wrap">
+  <div style="text-align:center"><span class="tag rv">Dúvidas</span><h2 class="d h2 rv">Perguntas <em>frequentes</em></h2></div>
+  <div class="faq">
+   <div class="q rv"><h3><button>Qual o investimento mínimo em anúncios?<i aria-hidden="true"></i></button></h3><div class="a"><div><p>Dá para começar com verbas menores, mas o ideal é ter fôlego para testar. No diagnóstico a gente olha seu ticket e sua margem e te diz um valor realista para começar sem desperdiçar.</p></div></div></div>
+   <div class="q rv"><h3><button>Em quanto tempo vejo resultado?<i aria-hidden="true"></i></button></h3><div class="a"><div><p>Os primeiros dados aparecem nas primeiras semanas. Resultado consistente costuma vir entre o segundo e o terceiro mês, depois da fase de testes. Prometer milagre na primeira semana não é com a gente.</p></div></div></div>
+   <div class="q rv"><h3><button>Vocês trabalham com infoproduto?<i aria-hidden="true"></i></button></h3><div class="a"><div><p>Sim. Fazemos lançamento, perpétuo e low ticket, e também atendemos e-commerce, serviços e negócios locais.</p></div></div></div>
+   <div class="q rv"><h3><button>Tem fidelidade no contrato?<i aria-hidden="true"></i></button></h3><div class="a"><div><p>Não. O contrato é mensal, com aviso de 30 dias para sair. A ideia é você continuar porque o número está subindo, não porque está preso a uma multa.</p></div></div></div>
+   <div class="q rv"><h3><button>A verba dos anúncios está inclusa?<i aria-hidden="true"></i></button></h3><div class="a"><div><p>Não. A verba é paga direto por você nas plataformas (Meta, Google, TikTok). Assim o dinheiro fica na sua conta e você tem total transparência do que foi gasto.</p></div></div></div>
+   <div class="q rv"><h3><button>Quanto custa?<i aria-hidden="true"></i></button></h3><div class="a"><div><p>A gente só passa valores depois do diagnóstico gratuito. Primeiro entendemos o seu negócio e vemos se faz sentido trabalhar junto. Aí montamos uma proposta do tamanho do que você precisa, sem porcentagem escondida sobre a verba.</p></div></div></div>
+   <div class="q rv"><h3><button>As contas e criativos ficam comigo se eu sair?<i aria-hidden="true"></i></button></h3><div class="a"><div><p>Sim. Contas de anúncio, pixel, páginas e criativos são seus. A gente trabalha com acesso de parceiro, nunca no nosso nome.</p></div></div></div>
+   <div class="q rv"><h3><button>Para quem a Scalefire não é?<i aria-hidden="true"></i></button></h3><div class="a"><div><p>Se você ainda não tem produto validado, não tem margem para investir em teste ou quer resultado em 7 dias, ainda não é a hora. E a gente te fala isso com sinceridade no diagnóstico.</p></div></div></div>
+  </div>
+ </div>
+</section>
+
+<section class="cta" id="contato">
+ <div class="wrap">
+  <div class="cta-box rv">
+   <svg class="big-fl" viewBox="0 0 100 100" aria-hidden="true"><use href="#fl" fill="#111"/></svg>
+   <div>
+    <span class="tag" style="color:var(--ink)">Diagnóstico gratuito</span>
+    <h2 class="d" style="margin-top:18px">Bora<br>escalar?</h2>
+    <p>Em 30 minutos a gente olha suas campanhas, sua página e seus números. Você sai com:</p>
+    <ol><li><b>1</b>Onde a sua verba está vazando</li><li><b>2</b>3 ações para aplicar já, mesmo sem contratar a gente</li><li><b>3</b>Uma verba inicial realista para o seu ticket</li></ol>
+   </div>
+   <form id="form">
+    <label>Seu nome<input name="nome" required placeholder="Como podemos te chamar?"></label>
+    <div class="two">
+     <label>Empresa / projeto<input name="empresa" required placeholder="Nome do negócio"></label>
+     <label>Tipo de negócio
+      <select name="tipo" required><option value="">Selecione</option><option>E-commerce</option><option>Infoproduto</option><option>Serviço</option><option>Negócio local</option></select>
+     </label>
+    </div>
+    <div class="two">
+     <label>Faturamento mensal
+      <select name="fat" required><option value="">Selecione</option><option>Ainda não faturo</option><option>Até R$ 10 mil</option><option>R$ 10 a 50 mil</option><option>R$ 50 a 200 mil</option><option>Acima de R$ 200 mil</option></select>
+     </label>
+     <label>Investe em anúncios/mês
+      <select name="ads" required><option value="">Selecione</option><option>Ainda não invisto</option><option>Até R$ 3 mil</option><option>R$ 3 a 10 mil</option><option>R$ 10 a 50 mil</option><option>Acima de R$ 50 mil</option></select>
+     </label>
+    </div>
+    <button class="btn" type="submit">Quero meu diagnóstico <svg aria-hidden="true"><use href="#arr"/></svg></button>
+    <small id="f-hint">Abre o WhatsApp com sua mensagem pronta. É só apertar enviar.</small>
+    <p id="f-status" role="status"></p>
+   </form>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <div class="f-top">
+   <div style="max-width:340px">
+    <a href="#top" class="brand"><span class="mark"><svg viewBox="-12 -14 172 116" aria-hidden="true"><use href="#sf" fill="#FF4F12"/></svg></span><b>Scale<span>fire</span></b></a>
+    <p style="color:#9b958a;margin-top:18px;line-height:1.6">Growth e performance para negócios que querem crescer com número, não com sorte.</p>
+   </div>
+   <div class="f-cols">
+    <div><h3>Navegação</h3><a href="#servicos">Serviços</a><a href="#metodo">Método</a><a href="#simulador">Simulador</a><a href="#quem-somos">Quem somos</a><a href="#faq">FAQ</a></div>
+    <div><h3>Contato</h3><a href="#" class="js-wa">WhatsApp</a><a href="#" class="js-ig">Instagram</a><a href="mailto:scalefire.marketing@gmail.com">scalefire.marketing@gmail.com</a><a href="#contato">Diagnóstico</a></div>
+   </div>
+  </div>
+  <div class="f-word">Scale<span>fire</span></div>
+  <div class="f-bot"><span>© <span id="yr"></span> Scalefire. Todos os direitos reservados.</span><a href="#top">Voltar ao topo ↑</a></div>
+ </div>
+</footer>
+
+<a href="#" class="wa js-wa" aria-label="WhatsApp"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3C9 3 3.3 8.6 3.3 15.6c0 2.5.7 4.8 2 6.8L3 29l6.8-2.2c1.9 1 4 1.6 6.2 1.6 7 0 12.7-5.7 12.7-12.7S23 3 16 3zm0 23.1c-2 0-3.9-.6-5.6-1.6l-.4-.2-4 1.3 1.3-3.9-.3-.4c-1.1-1.7-1.7-3.7-1.7-5.7C5.3 9.8 10.1 5 16 5s10.7 4.8 10.7 10.6S21.9 26.1 16 26.1zm5.9-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1c-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2s0-.5.1-.6l.5-.6c.2-.2.2-.3.3-.6.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4s-1.2 1.1-1.2 2.8 1.2 3.2 1.4 3.4 2.4 3.6 5.7 5c.8.3 1.4.5 1.9.7.8.3 1.5.2 2.1.1.6-.1 1.9-.8 2.2-1.5s.3-1.3.2-1.5c-.1-.1-.3-.2-.6-.4z"/></svg></a>
+
+<script>
+/* ===== CONFIG — troque aqui ===== */
+const WHATSAPP  = '';          // ex: '5551999999999' (com DDI 55 + DDD)
+const INSTAGRAM = 'scalefire'; // sem @
+const EMAIL     = 'scalefire.marketing@gmail.com';
+/* ================================ */
+
+const $=id=>document.getElementById(id);
+const reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const waLink = t => WHATSAPP ? `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(t)}` : '#contato';
+document.querySelectorAll('.js-wa').forEach(a=>{a.href=waLink('Oi, Scalefire! Quero um diagnóstico gratuito 🔥'); if(WHATSAPP){a.target='_blank';a.rel='noopener'}});
+document.querySelectorAll('.js-ig').forEach(a=>{a.href='https://instagram.com/'+INSTAGRAM;a.target='_blank';a.rel='noopener'});
+document.getElementById('yr').textContent=new Date().getFullYear();
+if(!WHATSAPP)$('f-hint').textContent='Abre seu e-mail com a mensagem pronta. É só apertar enviar.';
+
+/* nav + progress + glow */
+const nav=document.getElementById('nav'),prog=document.getElementById('prog'),glow=document.getElementById('glow');
+addEventListener('scroll',()=>{
+  nav.classList.toggle('s',scrollY>30);
+  const h=document.documentElement.scrollHeight-innerHeight;prog.style.width=(scrollY/h*100)+'%';
+},{passive:true});
+const fine=matchMedia('(pointer:fine)').matches&&!reduce;
+if(fine){addEventListener('pointermove',e=>{glow.style.transform=`translate(${e.clientX-260}px,${e.clientY-260}px)`},{passive:true})}else glow.remove();
+const bg=$('burger'),setMenu=o=>{nav.classList.toggle('open',o);bg.setAttribute('aria-expanded',o);bg.setAttribute('aria-label',o?'Fechar menu':'Abrir menu')};
+bg.onclick=()=>setMenu(!nav.classList.contains('open'));
+document.querySelectorAll('.links a').forEach(a=>a.onclick=()=>setMenu(false));
+addEventListener('keydown',e=>{if(e.key==='Escape'&&nav.classList.contains('open')){setMenu(false);bg.focus()}});
+
+/* magnetic buttons */
+if(fine)document.querySelectorAll('.mag').forEach(b=>{
+  b.addEventListener('pointermove',e=>{const r=b.getBoundingClientRect();b.style.transform=`translate(${(e.clientX-r.left-r.width/2)*.25}px,${(e.clientY-r.top-r.height/2)*.35}px)`});
+  b.addEventListener('pointerleave',()=>b.style.transform='');
+});
+
+/* marquees */
+const fill=(id,words)=>{const s=words.map(w=>`<span>${w}</span>`).join('');document.getElementById(id).innerHTML=s+s};
+fill('mq1',['Tráfego pago','Criativos','Funis','Lançamentos','CRO','Tracking','Escala']);
+fill('mq2',['Menos achismo','Mais venda','ROAS','CAC','LTV','Teste toda semana','Escala com fogo']);
+
+/* reveal */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.15,rootMargin:'0px 0px -40px 0px'});
+document.querySelectorAll('.rv').forEach((el,i)=>{el.style.transitionDelay=(el.closest('.svc,.cmp,.faq')?(i%6)*.06:0)+'s';io.observe(el)});
+
+/* manifesto word light-up */
+const man=document.getElementById('man');
+man.innerHTML=[...man.childNodes].map(n=>n.nodeType===3
+  ? n.textContent.split(/(\s+)/).map(w=>w.trim()?`<span class="w">${w}</span>`:w).join('')
+  : `<span class="w hot">${n.textContent}</span>`).join('');
+const words=[...man.querySelectorAll('.w')];
+function lightWords(){
+  const r=man.getBoundingClientRect(),start=innerHeight*.85,end=innerHeight*.3;
+  const p=Math.min(1,Math.max(0,(start-r.top)/(start-end+r.height*.6)));
+  const n=Math.round(p*words.length);words.forEach((w,i)=>w.classList.toggle('on',i<n));
+}
+addEventListener('scroll',lightWords,{passive:true});lightWords();
+
+/* method steps */
+const cards=[...document.querySelectorAll('.step-c')],bars=[...document.querySelectorAll('#meter i')];
+const so=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){const s=+e.target.dataset.s;cards.forEach(c=>c.classList.toggle('act',c===e.target));bars.forEach((b,i)=>b.classList.toggle('on',i<=s))}}),{rootMargin:'-45% 0px -45% 0px'});
+cards.forEach(c=>so.observe(c));
+
+/* faq */
+const qs=[...document.querySelectorAll('.q')];
+const closeQ=x=>{x.classList.remove('open');x.querySelector('button').setAttribute('aria-expanded','false');x.querySelector('.a').inert=true};
+qs.forEach((q,i)=>{const b=q.querySelector('button'),a=q.querySelector('.a');a.id='faq-a'+i;b.setAttribute('aria-controls',a.id);closeQ(q);
+  b.onclick=()=>{const o=q.classList.contains('open');qs.forEach(closeQ);if(!o){q.classList.add('open');b.setAttribute('aria-expanded','true');a.inert=false}}});
+
+/* simulator */
+const brl=v=>'R$ '+Math.round(v).toLocaleString('pt-BR');
+const cur={fat:0,v:0,roas:0,cpa:0,up:0};let sim=null,simTouched=false;
+function tween(key,to,fmt,el){
+  const from=cur[key];cur[key]=to;const t0=performance.now();
+  (function f(t){const k=Math.min(1,(t-t0)/450),e=1-Math.pow(1-k,3);el.textContent=fmt(from+(to-from)*e);if(k<1)requestAnimationFrame(f)})(t0);
+}
+function calc(){
+  const inv=+$('inv').value,cpc=+$('cpc').value,cv=+$('cv').value/100,tk=+$('tk').value;
+  $('o-inv').textContent=brl(inv);$('o-cpc').textContent='R$ '+cpc.toFixed(2).replace('.',',');
+  $('o-cv').textContent=(cv*100).toFixed(1).replace('.',',')+'%';$('o-tk').textContent=brl(tk);
+  const v=inv/cpc*cv,fat=v*tk,roas=fat/inv,cpa=v?inv/v:0,up=v*1.3*tk;
+  tween('fat',fat,brl,$('r-fat'));tween('v',v,x=>Math.round(x).toLocaleString('pt-BR'),$('r-v'));
+  tween('roas',roas,x=>x.toFixed(1).replace('.',',')+'x',$('r-roas'));tween('cpa',cpa,brl,$('r-cpa'));tween('up',up,brl,$('r-up'));
+  sim={inv,cpc,cv,tk,fat};
+  document.querySelectorAll('input[type=range]').forEach(r=>{const p=(r.value-r.min)/(r.max-r.min)*100;r.style.background=`linear-gradient(90deg,#FF4F12 ${p}%,#333 ${p}%)`});
+}
+document.querySelectorAll('input[type=range]').forEach(r=>r.addEventListener('input',()=>{simTouched=true;calc()}));calc();
+$('sim-cta').addEventListener('click',()=>{simTouched=true});
+
+/* form -> whatsapp */
+$('form').addEventListener('submit',e=>{
+  e.preventDefault();const f=new FormData(e.target);
+  let msg=`Oi, Scalefire! Quero um diagnóstico gratuito 🔥\n\nNome: ${f.get('nome')}\nEmpresa: ${f.get('empresa')}\nTipo: ${f.get('tipo')}\nFaturamento: ${f.get('fat')}\nInvestimento em anúncios: ${f.get('ads')}`;
+  if(simTouched&&sim)msg+=`\n\nSimulei no site: verba ${brl(sim.inv)}/mês, CPC R$ ${sim.cpc.toFixed(2).replace('.',',')}, conversão ${(sim.cv*100).toFixed(1).replace('.',',')}%, ticket ${brl(sim.tk)}`;
+  const st=$('f-status');
+  if(WHATSAPP){window.open(waLink(msg),'_blank');st.textContent='Abrimos o WhatsApp com sua mensagem. É só enviar!'}
+  else{location.href=`mailto:${EMAIL}?subject=${encodeURIComponent('Diagnóstico gratuito — '+f.get('empresa'))}&body=${encodeURIComponent(msg)}`;st.textContent='Abrimos seu e-mail com a mensagem pronta. É só enviar!'}
+});
+
+/* embers */
+const cv=$('embers'),ctx=cv.getContext('2d');let W,H,P=[];
+const DPR=Math.min(2,devicePixelRatio||1);
+function rs(){W=cv.clientWidth;H=cv.clientHeight;cv.width=W*DPR;cv.height=H*DPR;ctx.setTransform(DPR,0,0,DPR,0,0)}
+function mk(init){return{x:Math.random()*W,y:init?Math.random()*H:H+10,r:Math.random()*2.2+.6,vy:-(Math.random()*.7+.25),vx:(Math.random()-.5)*.3,ph:Math.random()*6.28,life:Math.random()*.6+.4}}
+rs();addEventListener('resize',rs);
+const N=Math.min(90,Math.round(W/16));for(let i=0;i<N;i++)P.push(mk(true));
+let mx=-999,my=-999;addEventListener('pointermove',e=>{mx=e.clientX;my=e.clientY},{passive:true});
+let heroVisible=true,running=false;
+function draw(){
+  ctx.clearRect(0,0,W,H);ctx.globalCompositeOperation='lighter';
+  const rc=cv.getBoundingClientRect(),lx=mx-rc.left,ly=my-rc.top;
+  for(const p of P){
+    p.ph+=.03;p.x+=p.vx+Math.sin(p.ph)*.3;p.y+=p.vy;
+    const dx=p.x-lx,dy=p.y-ly,d=Math.hypot(dx,dy)||1;if(d<120){p.x+=dx/d*1.5;p.y+=dy/d*1.5}
+    if(p.y<-10)Object.assign(p,mk(false));
+    const a=Math.min(1,p.y/H*1.4)*p.life,g=80+Math.floor(p.r*30);
+    ctx.beginPath();ctx.arc(p.x,p.y,p.r*3.2,0,6.283);ctx.fillStyle=`rgba(255,${g},18,${a*.12})`;ctx.fill();
+    ctx.beginPath();ctx.arc(p.x,p.y,p.r,0,6.283);ctx.fillStyle=`rgba(255,${g},18,${a})`;ctx.fill();
+  }
+}
+function loop(){if(!heroVisible||document.hidden){running=false;return}draw();requestAnimationFrame(loop)}
+function start(){if(!running&&!reduce){running=true;requestAnimationFrame(loop)}}
+new IntersectionObserver(([e])=>{heroVisible=e.isIntersecting;if(heroVisible)start()}).observe(cv);
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)start()});
+if(reduce)draw();else start();
+</script>
+</body>
+</html>
